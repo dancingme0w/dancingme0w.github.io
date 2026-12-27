@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects and notes by dancingme0w on probabilistic models, inference, and machine learning.">
+  <title>dancingme0w · Projects and notes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="name" href="mailto:dancingmeow@snu.ac.kr">dancingmeow@snu.ac.kr</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#notes">Notes</a>
+        <a href="https://github.com/dancingme0w">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" id="about" aria-labelledby="intro-title">
+      <div class="intro-title">
+        <h1 id="intro-title">Junseo Kim (<span class="korean-name" lang="ko">김준서</span>)</h1>
+        <p>Student, Dept. of Computer Science and Engineering (2026-)<br>Seoul National University</p>
+      </div>
+      <img class="portrait" src="assets/portrait.jpg" width="413" height="532" alt="Profile portrait">
+      <section class="profile-details" id="interests" aria-labelledby="interests-title">
+        <h2 id="interests-title">Interests</h2>
+        <p>I am interested in how assumptions about latent structure—such as independence, known factors, and symmetries—shape learned representations. More broadly, I want to understand when latent structure is identifiable and how learned representations can help reveal patterns and variation within a population. I look forward to exploring these questions through variational autoencoders, independent component analysis, equivariant learning, and inverse problems with physical prior.</p>
+      </section>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <figure class="project-visual vae-visual">
+            <img src="assets/vae-horseshoe.png" width="1857" height="1410" alt="Two views of a horseshoe-shaped latent code, colored by horizontal position and aspect ratio.">
+          </figure>
+          <h3>VAE Disentanglement</h3>
+          <p>How regularization changes latent geometry, and posterior collapse in toy VAEs. (2025 June, 2026 Dec.)</p>
+          <a class="project-link" href="https://dancingme0w.github.io/vae_disentanglement/">Read<span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project">
+          <figure class="project-visual wordle-visual" aria-label="Three guesses from an example Noisy Wordle run and the solver’s top three candidates.">
+            <div class="wordle-board" aria-label="Guess feedback">
+              <div class="tiles" role="img" aria-label="SULLY: S, first L, and second L are correct. U and Y are absent.">
+                <span class="correct">S</span><span>U</span><span class="correct">L</span><span class="correct">L</span><span>Y</span>
+              </div>
+              <div class="tiles" role="img" aria-label="BISES: I and the final S are correct. B, the first S, and E are unmarked.">
+                <span>B</span><span class="correct">I</span><span>S</span><span>E</span><span class="correct">S</span>
+              </div>
+              <div class="tiles" role="img" aria-label="FILLS: I and both Ls are correct. F and S are absent.">
+                <span>F</span><span class="correct">I</span><span class="correct">L</span><span class="correct">L</span><span>S</span>
+              </div>
+            </div>
+            <table class="posterior">
+              <caption>Top candidates</caption>
+              <tbody>
+                <tr><th scope="row">SILLS</th><td>27.1%</td></tr>
+                <tr><th scope="row">CILLS</th><td>4.4%</td></tr>
+                <tr><th scope="row">DILLS</th><td>4.4%</td></tr>
+              </tbody>
+            </table>
+          </figure>
+          <h3>Noisy Wordle</h3>
+          <p>Digital Computer Concept and Practice (2026 June) term project. Bayesian solver updating posterior from noisy feedback.</p>
+          <a class="project-link" href="https://dancingme0w.github.io/noisy_wordle/">Play<span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section notes" id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Notes</h2>
+      <ul class="note-list">
+        <li>
+          <div>
+            <h3>Diffusion</h3>
+            <p>Stochastic differential equations, objective, sampling, and guidance. (2025 Dec.)</p>
+          </div>
+          <a class="pdf-link" href="notes/diffusion-models.pdf" aria-label="Read Diffusion Models PDF">Read PDF <span aria-hidden="true">↗</span></a>
+        </li>
+        <li>
+          <div>
+            <h3>Supervised Learning Review</h3>
+            <p>Maximum likelihood and optimization methods, with derivations and exercises. (2024 Dec.)</p>
+          </div>
+          <a class="pdf-link" href="notes/supervised-learning-review.pdf" aria-label="Read Supervised Learning Review PDF">Read PDF <span aria-hidden="true">↗</span></a>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
